@@ -104,6 +104,10 @@ The integration test loads the plugin in libobs (OpenGL via Xvfb), renders every
 algorithm, type, mask and both background modes, and checks the
 recursion protection and the release of source references.
 
+## Support
+
+If the plugin helps you, I'd appreciate a coffee: [ko-fi.com/areadox](https://ko-fi.com/areadox) – voluntary, no strings attached.
+
 ## Licence
 
 GPL-2.0-or-later (like OBS Studio, whose libobs the plugin is linked against).
