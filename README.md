@@ -1,5 +1,7 @@
 # Areadox Blur
 
+🇩🇪 Deutsch · [🇬🇧 English](README.en.md)
+
 Ein Weichzeichner-Filter für **OBS Studio 33+** im Stil von
 [Composite Blur](https://github.com/FiniteSingularity/obs-composite-blur) –
 komplett in **Rust** geschrieben, ohne C-Code und ohne OBS-SDK zum Bauen.
