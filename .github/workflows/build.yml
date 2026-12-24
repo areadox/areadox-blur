@@ -97,6 +97,9 @@ jobs:
         run: |
           ver="${GITHUB_REF_NAME#v}"
           awk -v v="$ver" '$0 ~ "^## "v" " {f=1; next} /^## / {f=0} f' CHANGELOG.md > notes.md
+          { echo; echo "---"; echo; echo "## English"
+            awk -v v="$ver" '$0 ~ "^## "v" " {f=1; next} /^## / {f=0} f' CHANGELOG.en.md
+          } >> notes.md
           cat notes.md
       - uses: actions/download-artifact@v8
         with:

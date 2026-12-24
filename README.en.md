@@ -35,7 +35,7 @@ so that performance stays constant.
 
 ## Installation
 
-The ready-made packages are under [Releases](https://github.com/areadox/areadox-blur/releases) (built by GitHub CI). Changes are listed in the [CHANGELOG](CHANGELOG.md).
+The ready-made packages are under [Releases](https://github.com/areadox/areadox-blur/releases) (built by GitHub CI). Changes are listed in the [CHANGELOG](CHANGELOG.en.md).
 
 **Windows:** run `areadox-blur-<version>-windows-x64-installer.exe` (admin rights required) –
 the installer puts the plugin in the OBS 33 path and can be removed again via *Apps & Features*.

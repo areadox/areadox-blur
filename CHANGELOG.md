@@ -1,5 +1,7 @@
 # Changelog
 
+🇩🇪 Deutsch · [🇬🇧 English](CHANGELOG.en.md)
+
 ## 0.1.0 – 2026-11-22
 
 Erste Veröffentlichung.
