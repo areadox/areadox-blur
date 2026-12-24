@@ -104,6 +104,10 @@ Der Integrationstest lädt das Plugin in libobs (OpenGL über Xvfb), rendert jed
 Algorithmus, Typ, jede Maske und beide Hintergrund-Modi, prüft den
 Rekursionsschutz und die Freigabe von Quellen-Referenzen.
 
+## Unterstützen
+
+Wenn Ihnen das Plugin hilft, freue ich mich über einen Kaffee: [ko-fi.com/areadox](https://ko-fi.com/areadox) – freiwillig und ohne Gegenleistung.
+
 ## Lizenz
 
 GPL-2.0-or-later (wie OBS Studio, gegen dessen libobs das Plugin gelinkt wird).
